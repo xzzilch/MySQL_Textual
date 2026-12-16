@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.26"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -9,13 +9,13 @@ description = "A local-first terminal interface for MySQL"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-  "textual>=1.0,<2.0",
-  "mysql-connector-python>=9.0,<10.0",
+  "textual>=8.2.8,<9.0",
+  "mysql-connector-python>=26.10.0,<27.0",
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=8.0", "pytest-asyncio>=0.24", "ruff>=0.11"]
-build = ["pyinstaller>=6.10", "pillow>=10.4"]
+test = ["pytest>=9.2.0", "pytest-asyncio>=1.5.0", "ruff>=0.17.7"]
+build = ["pyinstaller>=6.22.3", "pillow>=13.0.0"]
 
 [project.scripts]
 sqltui = "sqltui.app:main"
